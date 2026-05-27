@@ -1,0 +1,7 @@
+database.db
+database.db-shm
+database.db-wal
+snapshot/
+vm/
+sandbox/
+work-mode-projects/
